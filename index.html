@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة تعلم غزة | التعليم مستمر</title>
+    <!-- Bootstrap & FontAwesome CDN -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. Header & Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-graduation-cap"></i> إشراقة أمل</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#lessons">الدروس</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video">المحاضرات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">تواصل معنا</a></li>
+                </ul>
+                <button id="darkModeToggle" class="btn btn-outline-light ms-lg-3"><i class="fas fa-moon"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="home" class="hero-section text-center text-white d-flex align-items-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">التعليم هو سلاحنا الأقوى</h1>
+            <p class="lead">منصة تعليمية بديلة لطلابنا في غزة لضمان استمرار المسيرة التعليمية.</p>
+            <a href="#lessons" class="btn btn-primary btn-lg">تصفح المواد الآن</a>
+        </div>
+    </header>
+
+    <!-- 3. Lessons Section (Data-Driven Rendering) -->
+    <section id="lessons" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">المواد الدراسية المتاحة</h2>
+            <div id="lessonsContainer" class="row g-4">
+                <!-- سيتم تعبئة البيانات هنا بواسطة JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Media Section -->
+    <section id="video" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="mb-4">شاهد كيف نتعلم</h2>
+            <div class="ratio ratio-16x9 mx-auto" style="max-width: 800px;">
+                <video controls>
+                    <source src="assets/video/promo.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Contact Form -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <h2 class="text-center mb-4">اطلب مساعدة تعليمية</h2>
+                    <form id="contactForm" class="p-4 border rounded shadow-sm">
+                        <input type="text" class="form-control mb-3" placeholder="الاسم الكامل" required>
+                        <input type="email" class="form-control mb-3" placeholder="البريد الإلكتروني" required>
+                        <textarea class="form-control mb-3" rows="4" placeholder="كيف يمكننا مساعدتك؟"></textarea>
+                        <button type="submit" class="btn btn-success w-100">إرسال الطلب</button>
+                    </form>
+                    <div id="formFeedback" class="mt-3 text-center d-none"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com"></script>
+    <script src="https://cdn.jsdelivr.net"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
